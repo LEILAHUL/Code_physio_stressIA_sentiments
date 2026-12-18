@@ -1,0 +1,34 @@
+# Dépendances du pipeline de traitement physiologique et Machine Learning
+# Installation : pip install -r requirements.txt
+
+# --- Traitement du signal ECG et Respiratoire ---
+neurokit2>=0.2.7           # ecg_peaks(), rsp_process(), HRV complet
+
+# --- Débruitage par ondelettes (ECG) ---
+PyWavelets>=1.6.0          # DWT Symlet 4 pour filtrage ECG
+
+# --- Calcul numérique et manipulation de données ---
+numpy>=1.26.0
+scipy>=1.12.0
+pandas>=2.2.0
+
+# --- Statistiques Avancées (Modèles Mixtes, Kruskal-Wallis, FDR) ---
+statsmodels>=0.14.0        # mixedlm, multipletests (FDR)
+
+# --- Machine Learning Classique ---
+scikit-learn>=1.4.0        # RandomForest, SelectKBest, PLSRegression, Clustering
+xgboost>=2.0.0             # XGBClassifier, XGBRegressor
+
+# --- Deep Learning (Réseaux de Neurones) ---
+tensorflow>=2.15.0         # Keras, Architectures Hybrides et Multi-Task Learning (MTL)
+
+# --- Exécution Parallèle et Optimisation ---
+joblib>=1.3.2              # Moteur multiprocessing pour accélérer l'analyse de cohorte
+psutil>=5.9.0              # Suivi des ressources système RAM/CPU
+
+# --- Visualisation ---
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# --- Utilitaires et Formats ---
+openpyxl>=3.1.2            # Création, lecture et stylisation de fichiers Excel (.xlsx)
